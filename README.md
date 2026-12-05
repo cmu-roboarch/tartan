@@ -1,4 +1,4 @@
-# Tartan: Microarchitecting a Robotic Processor
+# Tartan: Microarchitecting a Robotic Processor 
 
 This repository hosts the source code linked to the research detailed in the following paper presented at the International Symposium on Computer Architecture (ISCA), 2024:
 
